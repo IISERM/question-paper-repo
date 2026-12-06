@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T11:30:52.581Z",
-  "total_contributors": 57,
+  "last_updated": "2026-12-06T11:43:26.502Z",
+  "total_contributors": 58,
   "contributors": [
     {
       "username": "Jasmeen Kaur",
@@ -16,7 +16,7 @@
       "email": "ms25062@iisermohali.ac.in",
       "avatar_url": "https://ui-avatars.com/api/?name=BALAKUMARAN%20S&background=random&size=200",
       "profile_url": null,
-      "commits": 152
+      "commits": 154
     },
     {
       "username": "Manu A Sankaran",
@@ -225,6 +225,14 @@
       "avatar_url": "https://ui-avatars.com/api/?name=Parvesh%20Garg&background=random&size=200",
       "profile_url": null,
       "commits": 4
+    },
+    {
+      "username": "AVIRAL SINGH",
+      "name": "AVIRAL SINGH",
+      "email": "ms25178@iisermohali.ac.in",
+      "avatar_url": "https://ui-avatars.com/api/?name=AVIRAL%20SINGH&background=random&size=200",
+      "profile_url": null,
+      "commits": 3
     },
     {
       "username": "Shubham Kumar",
