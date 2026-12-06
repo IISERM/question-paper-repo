@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-27T16:23:00.757Z",
+  "last_updated": "2026-12-06T11:20:55.871Z",
   "total_contributors": 57,
   "contributors": [
     {
@@ -179,6 +179,14 @@
       "commits": 5
     },
     {
+      "username": "Tanmayii Tushar Kolhe",
+      "name": "Tanmayii Tushar Kolhe",
+      "email": "ms23034@iisermohali.ac.in",
+      "avatar_url": "https://ui-avatars.com/api/?name=Tanmayii%20Tushar%20Kolhe&background=random&size=200",
+      "profile_url": null,
+      "commits": 4
+    },
+    {
       "username": "NIRBHIK GUPTA",
       "name": "NIRBHIK GUPTA",
       "email": "ms24240@iisermohali.ac.in",
@@ -231,14 +239,6 @@
       "name": "Kunal Rana",
       "email": "ms23078@iisermohali.ac.in",
       "avatar_url": "https://ui-avatars.com/api/?name=Kunal%20Rana&background=random&size=200",
-      "profile_url": null,
-      "commits": 3
-    },
-    {
-      "username": "Tanmayii Tushar Kolhe",
-      "name": "Tanmayii Tushar Kolhe",
-      "email": "ms23034@iisermohali.ac.in",
-      "avatar_url": "https://ui-avatars.com/api/?name=Tanmayii%20Tushar%20Kolhe&background=random&size=200",
       "profile_url": null,
       "commits": 3
     },
