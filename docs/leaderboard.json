@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T11:44:27.665Z",
+  "last_updated": "2026-12-06T11:46:59.498Z",
   "total_contributors": 59,
   "contributors": [
     {
@@ -48,7 +48,7 @@
       "email": "ms24129@iisermohali.ac.in",
       "avatar_url": "https://ui-avatars.com/api/?name=SIDDHANT%20PANDA&background=random&size=200",
       "profile_url": null,
-      "commits": 101
+      "commits": 103
     },
     {
       "username": "MANVENDRA SINGH",
@@ -315,6 +315,14 @@
       "commits": 2
     },
     {
+      "username": "YASH SHARMA",
+      "name": "YASH SHARMA",
+      "email": "ms25230@iisermohali.ac.in",
+      "avatar_url": "https://ui-avatars.com/api/?name=YASH%20SHARMA&background=random&size=200",
+      "profile_url": null,
+      "commits": 2
+    },
+    {
       "username": "Somesh Sharma",
       "name": "Somesh Sharma",
       "email": "ms22182@iisermohali.ac.in",
@@ -447,14 +455,6 @@
       "name": "Soumadip Rabindranath Bhowmick",
       "email": "ms22074@iisermohali.ac.in",
       "avatar_url": "https://ui-avatars.com/api/?name=Soumadip%20Rabindranath%20Bhowmick&background=random&size=200",
-      "profile_url": null,
-      "commits": 1
-    },
-    {
-      "username": "YASH SHARMA",
-      "name": "YASH SHARMA",
-      "email": "ms25230@iisermohali.ac.in",
-      "avatar_url": "https://ui-avatars.com/api/?name=YASH%20SHARMA&background=random&size=200",
       "profile_url": null,
       "commits": 1
     },
