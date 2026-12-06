@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T11:20:55.871Z",
+  "last_updated": "2026-12-06T11:30:52.581Z",
   "total_contributors": 57,
   "contributors": [
     {
@@ -83,6 +83,14 @@
       "commits": 21
     },
     {
+      "username": "SHIVANSH SINGH",
+      "name": "SHIVANSH SINGH",
+      "email": "ms25031@iisermohali.ac.in",
+      "avatar_url": "https://ui-avatars.com/api/?name=SHIVANSH%20SINGH&background=random&size=200",
+      "profile_url": null,
+      "commits": 16
+    },
+    {
       "username": "ArnavMetrani",
       "name": "Arnav Metrani",
       "email": "115222861+ArnavMetrani@users.noreply.github.com",
@@ -99,20 +107,20 @@
       "commits": 15
     },
     {
-      "username": "SHIVANSH SINGH",
-      "name": "SHIVANSH SINGH",
-      "email": "ms25031@iisermohali.ac.in",
-      "avatar_url": "https://ui-avatars.com/api/?name=SHIVANSH%20SINGH&background=random&size=200",
-      "profile_url": null,
-      "commits": 12
-    },
-    {
       "username": "Arsh Dhir",
       "name": "Arsh Dhir",
       "email": "ms24025@iisermohali.ac.in",
       "avatar_url": "https://ui-avatars.com/api/?name=Arsh%20Dhir&background=random&size=200",
       "profile_url": null,
       "commits": 11
+    },
+    {
+      "username": "Tanmayii Tushar Kolhe",
+      "name": "Tanmayii Tushar Kolhe",
+      "email": "ms23034@iisermohali.ac.in",
+      "avatar_url": "https://ui-avatars.com/api/?name=Tanmayii%20Tushar%20Kolhe&background=random&size=200",
+      "profile_url": null,
+      "commits": 10
     },
     {
       "username": "RAGHAVENDRA N.D SALIAN",
@@ -177,14 +185,6 @@
       "avatar_url": "https://ui-avatars.com/api/?name=TAMAGHNA%20DEY&background=random&size=200",
       "profile_url": null,
       "commits": 5
-    },
-    {
-      "username": "Tanmayii Tushar Kolhe",
-      "name": "Tanmayii Tushar Kolhe",
-      "email": "ms23034@iisermohali.ac.in",
-      "avatar_url": "https://ui-avatars.com/api/?name=Tanmayii%20Tushar%20Kolhe&background=random&size=200",
-      "profile_url": null,
-      "commits": 4
     },
     {
       "username": "NIRBHIK GUPTA",
