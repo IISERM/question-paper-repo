@@ -74,8 +74,8 @@ Top contributors based on commit count:
 | 🥇 | Jasmeen Kaur | 166 |
 | 🥈 | BALAKUMARAN S | 152 |
 | 🥉 | Manu A Sankaran | 127 |
-| 4 | SASHVATH KRISHNAN S | 113 |
-| 5 | HARSH VARDHAN SHRESHTH | 104 |
+| 4 | SIDDHANT PANDA | 114 |
+| 5 | SASHVATH KRISHNAN S | 113 |
 
-*Last updated: 2026-12-06 11:58:41 UTC*
+*Last updated: 2026-12-06 12:00:23 UTC*
 
