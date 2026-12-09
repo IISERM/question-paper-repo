@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T12:00:23.209Z",
+  "last_updated": "2026-12-09T15:42:21.436Z",
   "total_contributors": 59,
   "contributors": [
     {
@@ -67,6 +67,14 @@
       "commits": 42
     },
     {
+      "username": "SHIVANSH SINGH",
+      "name": "SHIVANSH SINGH",
+      "email": "ms25031@iisermohali.ac.in",
+      "avatar_url": "https://ui-avatars.com/api/?name=SHIVANSH%20SINGH&background=random&size=200",
+      "profile_url": null,
+      "commits": 28
+    },
+    {
       "username": "Koushik Vijaya Kumar",
       "name": "Koushik Vijaya Kumar",
       "email": "ms23127@iisermohali.ac.in",
@@ -81,14 +89,6 @@
       "avatar_url": "https://ui-avatars.com/api/?name=VISHESH&background=random&size=200",
       "profile_url": null,
       "commits": 21
-    },
-    {
-      "username": "SHIVANSH SINGH",
-      "name": "SHIVANSH SINGH",
-      "email": "ms25031@iisermohali.ac.in",
-      "avatar_url": "https://ui-avatars.com/api/?name=SHIVANSH%20SINGH&background=random&size=200",
-      "profile_url": null,
-      "commits": 16
     },
     {
       "username": "ArnavMetrani",
